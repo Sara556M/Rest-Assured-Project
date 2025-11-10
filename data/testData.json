@@ -1,0 +1,10 @@
+{
+  "Register": {
+    "name": "UserTest",
+    "password": "testtest132"
+  },
+  "UpdatedData": {
+    "newName": "NewName",
+    "newPassword" : "newPassword456"
+  }
+}
